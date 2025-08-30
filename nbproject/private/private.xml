@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/felix/OneDrive/Documents/NetBeansProjects/tiendaropa4/src/com/tiendaropa/model/Product.java</file>
+            <file>file:/C:/Users/felix/OneDrive/Documents/NetBeansProjects/tiendaropa4/src/com/tiendaropa/model/User.java</file>
+            <file>file:/C:/Users/felix/OneDrive/Documents/NetBeansProjects/tiendaropa4/src/com/tiendaropa/model/Order.java</file>
+            <file>file:/C:/Users/felix/OneDrive/Documents/NetBeansProjects/tiendaropa4/src/com/tiendaropa/singleton/DiscountManager.java</file>
+            <file>file:/C:/Users/felix/OneDrive/Documents/NetBeansProjects/tiendaropa4/src/com/tiendaropa/decorator/DiscountComponent.java</file>
+            <file>file:/C:/Users/felix/OneDrive/Documents/NetBeansProjects/tiendaropa4/src/com/tiendaropa/decorator/BaseDiscount.java</file>
+            <file>file:/C:/Users/felix/OneDrive/Documents/NetBeansProjects/tiendaropa4/src/com/tiendaropa/decorator/DiscountDecorator.java</file>
+            <file>file:/C:/Users/felix/OneDrive/Documents/NetBeansProjects/tiendaropa4/src/com/tiendaropa/decorator/PercentageDiscount.java</file>
+            <file>file:/C:/Users/felix/OneDrive/Documents/NetBeansProjects/tiendaropa4/src/com/tiendaropa/decorator/CategoryDiscount.java</file>
+            <file>file:/C:/Users/felix/OneDrive/Documents/NetBeansProjects/tiendaropa4/src/com/tiendaropa/decorator/FrequentCustomerDiscount.java</file>
+            <file>file:/C:/Users/felix/OneDrive/Documents/NetBeansProjects/tiendaropa4/src/com/tiendaropa/command/Command.java</file>
+            <file>file:/C:/Users/felix/OneDrive/Documents/NetBeansProjects/tiendaropa4/src/com/tiendaropa/command/AddToCartCommand.java</file>
+            <file>file:/C:/Users/felix/OneDrive/Documents/NetBeansProjects/tiendaropa4/src/com/tiendaropa/command/RemoveFromCartCommand.java</file>
+            <file>file:/C:/Users/felix/OneDrive/Documents/NetBeansProjects/tiendaropa4/src/com/tiendaropa/factory/OrderFactory.java</file>
+            <file>file:/C:/Users/felix/OneDrive/Documents/NetBeansProjects/tiendaropa4/src/com/tiendaropa/factory/StandardOrderFactory.java</file>
+            <file>file:/C:/Users/felix/OneDrive/Documents/NetBeansProjects/tiendaropa4/src/com/tiendaropa/factory/ExpressOrderFactory.java</file>
+            <file>file:/C:/Users/felix/OneDrive/Documents/NetBeansProjects/tiendaropa4/src/com/tiendaropa/factory/PickupOrderFactory.java</file>
+            <file>file:/C:/Users/felix/OneDrive/Documents/NetBeansProjects/tiendaropa4/src/com/tiendaropa/view/ProductView.java</file>
+            <file>file:/C:/Users/felix/OneDrive/Documents/NetBeansProjects/tiendaropa4/src/com/tiendaropa/view/CartView.java</file>
+            <file>file:/C:/Users/felix/OneDrive/Documents/NetBeansProjects/tiendaropa4/src/com/tiendaropa/view/DiscountView.java</file>
+            <file>file:/C:/Users/felix/OneDrive/Documents/NetBeansProjects/tiendaropa4/src/com/tiendaropa/controller/ProductController.java</file>
+            <file>file:/C:/Users/felix/OneDrive/Documents/NetBeansProjects/tiendaropa4/src/com/tiendaropa/controller/CartController.java</file>
+            <file>file:/C:/Users/felix/OneDrive/Documents/NetBeansProjects/tiendaropa4/src/com/tiendaropa/controller/DiscountController.java</file>
+            <file>file:/C:/Users/felix/OneDrive/Documents/NetBeansProjects/tiendaropa4/src/com/tiendaropa/service/OrderService.java</file>
+            <file>file:/C:/Users/felix/OneDrive/Documents/NetBeansProjects/tiendaropa4/src/com/tiendaropa/main/Main.java</file>
+        </group>
+    </open-files>
+</project-private>
